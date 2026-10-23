@@ -1,0 +1,22 @@
+{
+  "name": "coupleflix-root",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "start": "node server/dist/index.js",
+    "test:e2e": "node test_e2e.js"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5",
+    "socket.io-client": "^4.8.4"
+  }
+}

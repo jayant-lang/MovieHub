@@ -1,0 +1,102 @@
+[
+  {
+    "id": "sticker-01-gf-kiss",
+    "name": "Blowing Kisses 💋",
+    "url": "/stickers/couple/sticker_01_gf_kiss.png",
+    "category": "partner",
+    "defaultWidth": 145,
+    "defaultHeight": 243,
+    "caption": "A sweet kiss sent straight to my heart across the screen",
+    "aspectRatio": 0.595
+  },
+  {
+    "id": "sticker-02-gf-ribbon",
+    "name": "Dreamy Princess 🎀",
+    "url": "/stickers/couple/sticker_02_gf_ribbon.png",
+    "category": "partner",
+    "defaultWidth": 145,
+    "defaultHeight": 229,
+    "caption": "Lost in daydreams, looking effortlessly elegant in soft ribbons",
+    "aspectRatio": 0.631
+  },
+  {
+    "id": "sticker-03-couple-date",
+    "name": "Love in Bloom 💕",
+    "url": "/stickers/couple/sticker_03_couple_date.png",
+    "category": "couple",
+    "defaultWidth": 145,
+    "defaultHeight": 180,
+    "caption": "Dinner together under blooming pink cherry blossoms, gazing into forever",
+    "aspectRatio": 0.802
+  },
+  {
+    "id": "sticker-04-bf-glasses",
+    "name": "Handsome Boyfriend 👓",
+    "url": "/stickers/couple/sticker_04_bf_glasses.png",
+    "category": "boyfriend",
+    "defaultWidth": 145,
+    "defaultHeight": 146,
+    "caption": "Lost in deep thoughts with golden sunlit warmth on his face",
+    "aspectRatio": 0.989
+  },
+  {
+    "id": "sticker-05-gf-royal-blue",
+    "name": "Desi Queen 👑✨",
+    "url": "/stickers/couple/sticker_05_gf_royal_blue.png",
+    "category": "partner",
+    "defaultWidth": 145,
+    "defaultHeight": 337,
+    "caption": "Stunning royal blue anarkali suit with sparkling jhumkas and timeless grace",
+    "aspectRatio": 0.429
+  },
+  {
+    "id": "sticker-06-gf-floral-smile",
+    "name": "Flower Beauty 💐",
+    "url": "/stickers/couple/sticker_06_gf_floral_smile.png",
+    "category": "partner",
+    "defaultWidth": 145,
+    "defaultHeight": 316,
+    "caption": "Gentle smile in blossom dress that makes every single day brighter",
+    "aspectRatio": 0.458
+  },
+  {
+    "id": "sticker-07-gf-childhood",
+    "name": "Little Sweetheart 🎀",
+    "url": "/stickers/couple/sticker_07_gf_childhood.png",
+    "category": "partner",
+    "defaultWidth": 145,
+    "defaultHeight": 177,
+    "caption": "The adorable schoolgirl who grew up to be the love of my whole life",
+    "aspectRatio": 0.815
+  },
+  {
+    "id": "sticker-08-gf-pink-angel",
+    "name": "Lovely Angel in Pink 🌸",
+    "url": "/stickers/couple/sticker_08_gf_pink_angel.png",
+    "category": "partner",
+    "defaultWidth": 145,
+    "defaultHeight": 242,
+    "caption": "Sweetest close-up selfie in soft pink with that cute nose pin",
+    "aspectRatio": 0.598
+  },
+  {
+    "id": "sticker-09-gf-cheeks-pose",
+    "name": "Cutest Smile in Bloom 💖",
+    "url": "/stickers/couple/sticker_09_gf_cheeks_pose.png",
+    "category": "partner",
+    "defaultWidth": 145,
+    "defaultHeight": 243,
+    "caption": "Framing her glowing cheeks with both hands, the most precious face on earth",
+    "aspectRatio": 0.595
+  },
+  {
+    "id": "sticker-10-gf-gingham",
+    "name": "Pretty in Pink 🍓",
+    "url": "/stickers/couple/sticker_10_gf_gingham.png",
+    "category": "partner",
+    "defaultWidth": 145,
+    "defaultHeight": 232,
+    "caption": "Fixing her hair with that irresistible sunshine radiance",
+    "aspectRatio": 0.623
+  }
+]
